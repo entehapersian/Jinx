@@ -29,7 +29,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 60
     env:
       BLITZ_API: https://registry.blitz.cloud/api/actions
